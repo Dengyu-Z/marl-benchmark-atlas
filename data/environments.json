@@ -780,5 +780,49 @@
       "scope_zh": "Sable 附录 B.7；额外扩展任务，不在 45 个主任务中。",
       "baseline_candidates_zh": "论文测试 Sable 等扩展性；一般算法还需任务接口。不要将算法已发表结果当作本仓库复现。"
     }
+  },
+  {
+    "id": "decoy",
+    "name": "DECOY (CS:GO)",
+    "kind": "online",
+    "action_space": "discrete",
+    "implementation": "Panda3D + DECOY",
+    "observation": "own position and health, bomb position and status, teammate positions and healths",
+    "reward": "configurable team and individual terms",
+    "description": "Two teams play a Counter-Strike: Global Offensive round through waypoint-level movement only. / 只用路径点级别的移动决策来进行 CS:GO 回合的双队对抗环境。",
+    "tags": [
+      "competitive",
+      "combat",
+      "navigation",
+      "long-horizon"
+    ],
+    "upstream": [
+      {
+        "label": "Official DECOY",
+        "url": "https://github.com/HATS-ICT/decoy"
+      },
+      {
+        "label": "Paper (WSC 2025)",
+        "url": "https://arxiv.org/abs/2509.06355"
+      }
+    ],
+    "comparability_warning": "Team size, RewardConfig and opponent policy all change the task. The default config leaves objective_progress at 0, while the bundled IPPO baseline turns it on. The paper lists view direction among the actions, and the released environment exposes Discrete(9) movement plus stop, so cite the code commit together with the paper.",
+    "metrics": "Report team win rate with the win reason (elimination, bomb detonated, bomb defused or timeout), team size and the opponent. Upstream reports that random 2v2 play ends in a CT timeout win in all 12 measured episodes, which makes T win rate against a fixed random CT a readable first signal.",
+    "getting_started": "Download the de_dust2 map with the upstream script, then start at 2v2 with the README loop and sample actions from info['action_mask']. Panda3D allows one environment per process, so parallel rollouts need subprocesses.",
+    "papers": [],
+    "evidence_status": "literature_checked",
+    "runtime_status": "not_run",
+    "checked_on": "2027-01-01",
+    "card": "docs/environments/decoy.md",
+    "beginner": {
+      "agents_zh": "进攻方（T）和防守方（CT）的队员，每队人数可配置",
+      "goal_zh": "进攻方要安放炸弹或消灭对手，防守方要阻止安放、拆除炸弹或拖到时间结束。",
+      "action_example_zh": "从当前路径点向八个方向之一移动，或停在原地。",
+      "action_scope_zh": "离散，共 9 个动作；info[\"action_mask\"] 标出当前路径点的合法方向。",
+      "reward_density": "config-dependent",
+      "reward_explanation_zh": "默认包含回合胜负、击杀与阵亡、伤害、安放与拆除炸弹以及很小的时间惩罚；朝目标前进的塑形项默认关闭。",
+      "scope_zh": "DECOY 官方代码，de_dust2 地图；射击和伤害由在职业比赛数据上训练的模型决定，智能体不控制瞄准。",
+      "baseline_candidates_zh": "官方代码自带 IPPO（队内共享参数、动作掩码）。这是双队对抗任务，合作类算法要先固定对手策略或使用自博弈。"
+    }
   }
 ]
