@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img alt="Resource records: 18" src="https://img.shields.io/badge/resources-18-0f766e" />
+  <img alt="Resource records: 19" src="https://img.shields.io/badge/resources-19-0f766e" />
   <img alt="Paper cards: 16" src="https://img.shields.io/badge/paper_cards-16-2563eb" />
   <img alt="Sable main tasks: 45" src="https://img.shields.io/badge/Sable_tasks-45-7c3aed" />
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-64748b" />
@@ -66,7 +66,7 @@ Three details that matter before copying a result:
 
 ## What is covered
 
-The [18 resource cards](docs/environment-index.md) include the six Sable suites, SMAC, SMACv2, MA-MuJoCo, VMAS, Google Research Football, Overcooked, CAMAR, didactic coordination games, open-system Wildfire, SUMO-RL, OG-MARL and NEOM.
+The [19 resource cards](docs/environment-index.md) include the six Sable suites, SMAC, SMACv2, MA-MuJoCo, VMAS, Google Research Football, Overcooked, CAMAR, didactic coordination games, open-system Wildfire, SUMO-RL, OG-MARL, NEOM and DECOY.
 
 The [16 paper cards](docs/paper-index.md) preserve environment mappings, on/off-policy labels, training/execution assumptions, source sections and unresolved details. One paper concerns reasoning-language-model RL and is explicitly marked **background only**. No uploaded PDF is redistributed.
 

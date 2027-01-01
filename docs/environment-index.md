@@ -24,3 +24,4 @@ Generated from `data/environments.json`. Each row is scoped to named implementat
 | [SUMO-RL traffic signals](environments/sumo-rl.md) | online | discrete | SUMO + sumo-rl | graph-coupling, credit-assignment, traffic | not_run |
 | [OG-MARL](environments/og-marl.md) | offline-dataset | both | offline dataset collection + baseline code | offline-rl, dataset-quality, coverage | not_run |
 | [NEOM (Sable scalability task)](environments/neom.md) | paper-specific | discrete | Sable paper/code | scalability, coordination | not_run |
+| [DECOY (CS:GO)](environments/decoy.md) | online | discrete | Panda3D + DECOY | competitive, combat, navigation, long-horizon | not_run |

@@ -28,6 +28,7 @@
 | [SUMO-RL traffic signals](environments/sumo-rl.md) | 道路网络中控制信号灯的路口控制器 | 调节交通灯，让网络里的排队和等待下降。 | 离散 | 依具体任务／奖励配置 |
 | [OG-MARL](environments/og-marl.md) | 已经记录好的多智能体轨迹中的行为主体 | 用已有轨迹学习新策略；训练时未必允许重新向环境采样。 | 依版本可离散／连续 | 依所选离线数据 |
 | [NEOM (Sable scalability task)](environments/neom.md) | 共同拼出一维数值图案的位置／决策者 | 让所有人的离散选择拼成指定的周期图案，用于人数扩展实验。 | 离散 | 过程反馈 + 完成奖励 |
+| [DECOY (CS:GO)](environments/decoy.md) | 进攻方（T）和防守方（CT）的队员，每队人数可配置 | 进攻方要安放炸弹或消灭对手，防守方要阻止安放、拆除炸弹或拖到时间结束。 | 离散 | 依具体任务／奖励配置 |
 
 ## 用 LBF 举例读懂一行
 

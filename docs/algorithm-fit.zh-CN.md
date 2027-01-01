@@ -1,6 +1,6 @@
 # 看懂环境，再选择算法
 
-[中文首页](../README.zh-CN.md) · [18 条直观介绍](environment-overview.zh-CN.md) · [English](algorithm-fit.md)
+[中文首页](../README.zh-CN.md) · [19 条直观介绍](environment-overview.zh-CN.md) · [English](algorithm-fit.md)
 
 **先看动作接口能否兼容，再看观测和训练／执行条件，最后看这个任务是否适合检验你的研究问题。** 这里的表是兼容性筛选，不是算法成绩排名。
 
